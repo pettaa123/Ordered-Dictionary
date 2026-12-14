@@ -1,0 +1,49 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="0ZZTEMPZZ_SyncInst_Add.vi:4350001">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="583"/>
+          <SignalUID value="351"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Ordered Object Dictionary.lvclass:Validate Key Type.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+          <Signal index="158" enabled="1"/>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1393"/>
+          <SignalUID value="1494"/>
+          <SignalUID value="1471"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Test Ordered Object Dictionary.lvclass:test Add incosistens key types.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1410"/>
+          <SignalUID value="1230"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>

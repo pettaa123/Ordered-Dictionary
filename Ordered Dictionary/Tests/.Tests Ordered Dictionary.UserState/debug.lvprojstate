@@ -1,0 +1,19 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Test Ordered Dictionary.lvclass:test Add.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="553"/>
+          <SignalUID value="660"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
