@@ -56,3 +56,4 @@ obj/Debug
 *.svclog
 *.scc
 *.aliases
+*.UserState
